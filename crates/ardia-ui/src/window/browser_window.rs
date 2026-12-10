@@ -6435,7 +6435,8 @@ impl BrowserWindowView {
                 this.child(peek_overlay(
                     &chrome,
                     tab,
-                    body.into_any_element(),
+                    body.children(crate::window::client_frame::resize_handles(window))
+                        .into_any_element(),
                     shown,
                     peek_scrim,
                 ))
