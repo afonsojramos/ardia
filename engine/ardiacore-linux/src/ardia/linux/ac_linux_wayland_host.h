@@ -45,7 +45,6 @@ bool PlaceWaylandPage(BrowserWindowInterface* browser,
                       uint64_t parent,
                       const gfx::Rect& frame,
                       const gfx::Rect& clip_in_frame,
-                      double scale,
                       uint64_t seq);
 bool WaylandPageAttachedTo(BrowserWindowInterface* browser, uint64_t parent);
 void HideWaylandPage(BrowserWindowInterface* browser, bool detach);
