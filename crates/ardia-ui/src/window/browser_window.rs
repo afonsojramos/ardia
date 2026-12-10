@@ -6435,8 +6435,7 @@ impl BrowserWindowView {
                 this.child(peek_overlay(
                     &chrome,
                     tab,
-                    body.children(crate::window::client_frame::resize_handles(window))
-                        .into_any_element(),
+                    body.into_any_element(),
                     shown,
                     peek_scrim,
                 ))
@@ -6619,7 +6618,8 @@ impl BrowserWindowView {
         if crate::sidebar::hover_card::has_pending_leave(self.window_id.as_str()) {
             window.request_animation_frame();
         }
-        body.into_any_element()
+        body.children(crate::window::client_frame::resize_handles(window))
+            .into_any_element()
     }
 }
 
